@@ -1,0 +1,16 @@
+# Per-user settings (saved target size / save folder)
+settings.json
+
+# Windows shortcut - points at this machine's Python and paths
+*.lnk
+
+__pycache__/
+
+# PyInstaller output (build.ps1)
+build/
+dist/
+*.spec
+
+# Local dev tools 
+/tools
+
